@@ -49,8 +49,8 @@ Output: 4
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.8 MB (beats 83.75%)  
-**Submitted:** 2026-11-24T10:51:49.964Z  
+**Memory:** 8.9 MB (beats 24.23%)  
+**Submitted:** 2026-12-01T08:45:34.586Z  
 
 ```c
 int searchInsert(int* nums, int numsSize, int target) {
@@ -58,6 +58,7 @@ int searchInsert(int* nums, int numsSize, int target) {
     int right = numsSize - 1;
 
     while (left <= right) {
+        
         int mid = left + (right - left) / 2;
 
         if (nums[mid] == target) {
@@ -68,9 +69,10 @@ int searchInsert(int* nums, int numsSize, int target) {
             right = mid - 1;
         }
     }
-
     return left;
 }
+    
+
 ```
 
 ---
